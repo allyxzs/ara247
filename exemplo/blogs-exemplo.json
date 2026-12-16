@@ -1,0 +1,181 @@
+{
+ "referencia": "2026-12-16",
+ "blogs": [
+  {
+   "nome": "Caderno de Bordo",
+   "url": "cadernodebordo.exemplo",
+   "descricao": "viagens lentas e mapas desenhados à mão",
+   "posts": [
+    {
+     "titulo": "Três dias de trem pelo interior",
+     "data": "2026-12-12",
+     "tags": [
+      "viagem",
+      "trem"
+     ],
+     "links_para": [
+      "Panela de Ferro",
+      "Oficina Aberta"
+     ]
+    },
+    {
+     "titulo": "Como desenho meus mapas",
+     "data": "2026-11-28",
+     "tags": [
+      "viagem",
+      "desenho"
+     ],
+     "links_para": [
+      "Oficina Aberta"
+     ]
+    },
+    {
+     "titulo": "Mochila leve, cabeça leve",
+     "data": "2026-11-10",
+     "tags": [
+      "viagem"
+     ],
+     "links_para": [
+      "Horta na Janela"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Panela de Ferro",
+   "url": "paneladeferro.exemplo",
+   "descricao": "receitas de fogão a lenha",
+   "posts": [
+    {
+     "titulo": "Feijão tropeiro de domingo",
+     "data": "2026-12-14",
+     "tags": [
+      "receita",
+      "domingo"
+     ],
+     "links_para": [
+      "Caderno de Bordo",
+      "Horta na Janela"
+     ]
+    },
+    {
+     "titulo": "O tempero que veio da viagem",
+     "data": "2026-12-01",
+     "tags": [
+      "receita",
+      "viagem"
+     ],
+     "links_para": [
+      "Caderno de Bordo"
+     ]
+    },
+    {
+     "titulo": "Pão de queijo sem segredo",
+     "data": "2026-11-17",
+     "tags": [
+      "receita"
+     ],
+     "links_para": [
+      "Caderno de Bordo"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Oficina Aberta",
+   "url": "oficinaaberta.exemplo",
+   "descricao": "marcenaria e consertos caseiros",
+   "posts": [
+    {
+     "titulo": "Restaurando uma cadeira de palhinha",
+     "data": "2026-12-08",
+     "tags": [
+      "marcenaria",
+      "restauro"
+     ],
+     "links_para": [
+      "Caderno de Bordo",
+      "Arquivo Vivo"
+     ]
+    },
+    {
+     "titulo": "Ferramentas que valem o preço",
+     "data": "2026-11-20",
+     "tags": [
+      "marcenaria"
+     ],
+     "links_para": [
+      "Caderno de Bordo"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Horta na Janela",
+   "url": "hortanajanela.exemplo",
+   "descricao": "temperos e hortaliças em apartamento",
+   "posts": [
+    {
+     "titulo": "Manjericão o ano inteiro",
+     "data": "2026-10-26",
+     "tags": [
+      "horta",
+      "receita"
+     ],
+     "links_para": [
+      "Panela de Ferro"
+     ]
+    },
+    {
+     "titulo": "Terra boa sem gastar muito",
+     "data": "2026-10-05",
+     "tags": [
+      "horta"
+     ],
+     "links_para": []
+    }
+   ]
+  },
+  {
+   "nome": "Arquivo Vivo",
+   "url": "arquivovivo.exemplo",
+   "descricao": "história oral do bairro",
+   "posts": [
+    {
+     "titulo": "A padaria de 1962",
+     "data": "2026-12-15",
+     "tags": [
+      "história",
+      "bairro"
+     ],
+     "links_para": [
+      "Oficina Aberta",
+      "Memória do Rio"
+     ]
+    },
+    {
+     "titulo": "Fotos da rua principal",
+     "data": "2026-11-30",
+     "tags": [
+      "história",
+      "foto"
+     ],
+     "links_para": [
+      "Oficina Aberta"
+     ]
+    },
+    {
+     "titulo": "Quem lembra do cinema?",
+     "data": "2026-11-15",
+     "tags": [
+      "história",
+      "bairro"
+     ],
+     "links_para": [
+      "Memória do Rio"
+     ]
+    }
+   ]
+  }
+ ]
+}
